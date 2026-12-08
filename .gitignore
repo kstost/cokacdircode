@@ -1,10 +1,7 @@
 # Rust build artifacts
-/target/
+/target
 **/*.rs.bk
 Cargo.lock
-
-/dist/
-/dist_beta/
 
 
 # Builder tools (downloaded automatically)
